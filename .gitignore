@@ -329,3 +329,19 @@ TSWLatexianTemp*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+## Python / EMS 仿真项目
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# 上面的 LaTeX 规则 *.[1-9] 会误伤目录名 ems_sim_model_v4.2，
+# 需显式取消忽略，保证优化版本可提交与后续维护。
+!ems_sim_model/ems_sim_model_v4.2/
+!ems_sim_model/ems_sim_model_v4.2/**
+
+# 反忽略规则之后再次排除运行缓存
+ems_sim_model/ems_sim_model_v4.2/**/__pycache__/
+ems_sim_model/ems_sim_model_v4.2/**/*.py[cod]
+ems_sim_model/ems_sim_model_v4.2/.pytest_cache/
